@@ -86,6 +86,19 @@ and I will receive entire donation (or pay lower tax, 0% 7% 12%)
 
 3) Bank account ....... IBAN/SWIFT ........ Recipient name: ....
 
+### Email REGISTER
+
+Aby się rejestrować jako darczyńca, w razie braku strony WWW, zamiast tego Darczyńca wyśle email według wzoru:
+
+```
+Chcę wpłacić dla Ciebie datek.
+Jestem osobą posiadającą polski nr NIP ........
+
+Wcześniej wpłacałem dla Ciebie na nie więcej niż 500 USD (na dzień wysłania) łącznie;
+Nie posiadam konta na DONATEME.
+
+Podaj adres Bitcoin do wpłaty.
+```
 
 ## Strona DONATEME
 
