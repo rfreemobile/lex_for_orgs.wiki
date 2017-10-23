@@ -2,6 +2,17 @@ Informacje dla osób zbierających datki w Polsce.
 
 (Disclaimer: nie jesteśmy prawnikami, podane tu informacje to szkic i mogą być całkowicie błędne!)
 
+---
+
+III-grupa podatkowa (osoby obce dają),
+
+* 0% podatku do datków do 4902
+* 12% podatku do datków do 10278 zl
+* 16% podatku od datków do 20556 zl
+* 20% powyżej
+
+Art 4a pkt 1 ust 2 ustawy o spadkach i darowiznach - trzeba dokumentować wpłaty?
+
 --- 
 
 ## Autor
