@@ -4,21 +4,48 @@ Informacje dla osób zbierających datki w Polsce.
 
 --- 
 
-Programiści rejestrują się na portalu www DONATEME i każdy z nich: podaje na zapas kilka adresów Bitcoin, lub jeden.
+## Autor
 
-Podają pseudonim. NIE muszą podawać nic innego.
+auto
 
-Darczyńcy:
+Open-Source tzn:
 
-1) Wpłacają po prostu Bitcoin na ogólne konto Bitcoin programisty, bez identyfikowania kim są.
+* dany projekt może również otrzymywać część pracy komercyjnie.  
+* jeden Autor może na raz otrzymywać datki tak jak tu opisano (bo np działa społecznie odnośnie projektu) jak i działać komercyjnie (np na umowę tworzyć jego część).  
+* projekt jest ogólnie open-source, chociaż może on wyróżnić podmiot komercyjny który ma więcej praw, np może zmieniać licencję na przyszłość (ale nie może nikt anulować starych).
+* dany podmiot komercyjny może zarabiać komercyjnie też na wsparciu płatnym, lub też np wydając wersję gdzie domyślnie ten podmiot dostaje część funduszy lub sprzedaje reklamy; natomiast nie może zakazać innym podmiotom wydać swojej własnej wersji.    
+
+Autor rejestrują się na portalu www DONATEME, podaje **pseudonim** oraz podaje na zapas **kilka** adresów Bitcoin konkretnych, oraz 1 ogólny dla wpłat anonimowych.
+
+## Darczyńcy
+
+1) btc-anon: wpłacają anonimowo BTC na konto ogólne danego autora.
+2) usd-bank: Wpłacają na konto bankowe (PLN, USD, EUR), tam widać ich dane.  
+3) btc-register: 
+
+Rejestrują się jako darczyńcy, równocześnie oświadczają iż nigdy nie wpłacili i nie wpłacą oni metodą (1) ani metodą (2) (a w innym wypadku policzy się to indywidualnie wyjątkowo tak aby datki od nich rejestrowane połączyć z bankowymi i btc-anonimowymi).
 
 2) Lub wpłacają podając kim są (np nr paszportu). Numer ten nie jest sprawdzany. Zakłada się działanie w dobrej wierze.
 
-Aby działać w trybie 2, najpierw podają te swoje dane, wówczas dostają adres Bitcoin który jest unikalny jeden dla tupli {darczyńca, programista-odbiorca}.
+Aby działać w trybie 2, najpierw podają te swoje dane, wówczas dostają adres Bitcoin który jest unikalny jeden dla tupli danych: {darczyńca, programista-odbiorca}.
 
-Wszelkie wpływy na ten adres są liczone jako datki od tego darczyńcy. (Mimo iż ktoś inny może znaleźć adres i tam wysyłać, ale po co, idiotyzm).
+Jeden darczyńca może mieć tylko 1 konto w portalu DONATEME, np. nie ma prawa założyć jednego konta jako PESEL-123456789 a drugiego jako PrawoJazdy-ABCD1234567 co by nas zmyliło i nie zauważylibyśmy iż to ta sama osoba.
 
-Osoba obdarowana rozlicza się (rocznie) w taki sposób, np `Bob`
+Wszelkie wpływy na ten adres są liczone jako datki od tego darczyńcy.
+(Mimo iż ktoś inny może znaleźć adres i tam wysyłać, ale po co, idiotyzm).
+
+Datki anonimowe są liczone tak jakby były w najgorszym razie od darczyńcy który wpłacił najwięcej.
+
+Przykładowo `Bob` dostał (w ostatnich 5 latach)
+* 5000$ anonimowo
+* 5000$ anonimowo
+* 5000$ anonimowo
+* 2000$ od darczyńcy X
+* 2000$ od darczyńcy X
+* 3000$ od darczyńcy Y
+* 9000$ od darczyńcy Z
+* 12000$ przelewem bankowym od darczyńcy Q
+
 
 
 --- 
