@@ -6,47 +6,62 @@ Informacje dla osób zbierających datki w Polsce.
 
 ## Autor
 
-auto
+Autor to rezydent Polski tworzący projekt OpenSource.
 
-Open-Source tzn:
+OpenSource lecz:
 
-* dany projekt może również otrzymywać część pracy komercyjnie.  
-* jeden Autor może na raz otrzymywać datki tak jak tu opisano (bo np działa społecznie odnośnie projektu) jak i działać komercyjnie (np na umowę tworzyć jego część).  
-* projekt jest ogólnie open-source, chociaż może on wyróżnić podmiot komercyjny który ma więcej praw, np może zmieniać licencję na przyszłość (ale nie może nikt anulować starych).
-* dany podmiot komercyjny może zarabiać komercyjnie też na wsparciu płatnym, lub też np wydając wersję gdzie domyślnie ten podmiot dostaje część funduszy lub sprzedaje reklamy; natomiast nie może zakazać innym podmiotom wydać swojej własnej wersji.    
+* Jeden Autor może na raz otrzymywać datki tak jak i działać komercyjnie nad projektem (np na umowę o dzieło, zlecenie, etat, tworzyć jego część, komercyjnie oferować różne usługi odnośnie projektu).
+* Projekt jest OpenSource, chociaż może on wyróżnić podmiot (w tym) komercyjny który ma więcej praw, np może zmieniać licencję w przyszłość (ale nie może nikt anulować starych) lub ma prawa do oficjalnej nazwy, marki
 
-Autor rejestrują się na portalu www DONATEME, podaje **pseudonim** oraz podaje na zapas **kilka** adresów Bitcoin konkretnych, oraz 1 ogólny dla wpłat anonimowych.
+Autorzy rejestrują się na portalu www DONATEME, każdy z nich podaje **pseudonim** oraz podaje na zapas **kilka** adresów BTC unikalnych + 1 ogólny.
 
 ## Darczyńcy
 
-1) btc-anon: wpłacają anonimowo BTC na konto ogólne danego autora.
-2) usd-bank: Wpłacają na konto bankowe (PLN, USD, EUR), tam widać ich dane.  
-3) btc-register: 
+Ludzie mogą dotować pracę danego Autora na parę sposobów:
 
-Rejestrują się jako darczyńcy, równocześnie oświadczają iż nigdy nie wpłacili i nie wpłacą oni metodą (1) ani metodą (2) (a w innym wypadku policzy się to indywidualnie wyjątkowo tak aby datki od nich rejestrowane połączyć z bankowymi i btc-anonimowymi).
+1) ANON: wpłacają anonimowo BTC na konto ogólne danego autora - domyślnie anonimowo  
+2) BANK: wpłacają na konto bankowe (PLN, USD, EUR) - tam widać ich dane  
+3) REGISTER: rejestrują się i dostają wówczas unikalne adresy BTC  
 
-2) Lub wpłacają podając kim są (np nr paszportu). Numer ten nie jest sprawdzany. Zakłada się działanie w dobrej wierze.
+### Rejestrowani
 
-Aby działać w trybie 2, najpierw podają te swoje dane, wówczas dostają adres Bitcoin który jest unikalny jeden dla tupli danych: {darczyńca, programista-odbiorca}.
+Jeden darczyńca może mieć tylko 1 konto w portalu DONATEME.
 
-Jeden darczyńca może mieć tylko 1 konto w portalu DONATEME, np. nie ma prawa założyć jednego konta jako PESEL-123456789 a drugiego jako PrawoJazdy-ABCD1234567 co by nas zmyliło i nie zauważylibyśmy iż to ta sama osoba.
+Darczyńca oświadcza iż nigdy nie wpłacał innymi metodami, lub też wskazuje które wpłaty były od niego lub przynajmniej jaka była ich łączna wartość.
+* to ustala jego Bilans, na 0 lub na wskazaną kwotę.  
+* wpłaty anonimowe (metoda 1) które poda jako swoje są usuwane z puli ANON i liczone jako REGISTER
 
-Wszelkie wpływy na ten adres są liczone jako datki od tego darczyńcy.
-(Mimo iż ktoś inny może znaleźć adres i tam wysyłać, ale po co, idiotyzm).
+Pozostałe kwoty ANON są liczone tak jakby były wpłacone przez największego darczyńcę.
 
-Datki anonimowe są liczone tak jakby były w najgorszym razie od darczyńcy który wpłacił najwięcej.
+Największy darczyńca to największa z kwot BANK i REGISTER.
+
+* zakładamy iż darczyńcy podają prawdziwe dane
+* zakładamy iż darczyńcy mówią prawdę podając iż nie wpłacali innymi meteodami
+
+# Przykład
 
 Przykładowo `Bob` dostał (w ostatnich 5 latach)
-* 5000$ anonimowo
-* 5000$ anonimowo
-* 5000$ anonimowo
-* 2000$ od darczyńcy X
-* 2000$ od darczyńcy X
-* 3000$ od darczyńcy Y
-* 9000$ od darczyńcy Z
-* 12000$ przelewem bankowym od darczyńcy Q
+
+* 5000$ ANON
+* 5000$ ANON
+* 2000$ REGISTER od darczyńcy X
+* 2000$ REGISTER od darczyńcy X
+* 3000$ REGISTER od darczyńcy Y
+* 9000$ REGISTER od darczyńcy Z
+* 12000$ BANK przelewem bankowym od darczyńcy Q
+
+Największy darczyńca to 12000$.
+
+Anonimowe wpłaty razem 10000$ są podatkowane tak jakby wpłacił je też Q czyli od razu od największego progu w tym wypadku (20%).
+
+Darczyńca X jest rozliczany od 0, przez kolejne progi, razem 4000$ wpłacił
+
+Analogicznie Y od 0, przez kolejne swoje progi.
+
+Analogicznie Z przez swoje progi.
 
 
+# Ogłoszenie
 
 --- 
 
@@ -58,53 +73,47 @@ you can donate to me:
 2) Bitcoin to same address but use this website: https://DONATEME.XYZ/`projectname`/`bob`
 and I will receive entire donation (or pay lower tax, 0% 7% 12%)
 
+3) Bank account ....... IBAN/SWIFT ........ Recipient name: ....
 
 
-Site DONATEME
+## Strona DONATEME
 
 Hi,
-here you can declare your donation for user `Bob` (regarding project `projectname`).
-
-If you just provide country and some unique-number,  
-then `Bob` will receive more money (pay less tax),  
-and you can optionally go into wall of fame.  
-
+here you can declare your donation for user `Bob` (regarding project `project1`).  
 Select:
 1. [ login - I already registered here as donor (log in as donor) ]  
 2. [ register - I did not register here as donor yet ]
-
 
 1. Hello, please log in as the donor:
 email: ......  
 password: ......
 Reset Password ->  Please give your email .... ; Password reset link was sent.
 
-
-
 2. Register as frist-time (for `bob`) donor:
 Country: ......  
-E-mail: ..... (all domains allowed)
-ID-document: [Passport Serial Number] / NIP (only for Poland) / Government ID card SN / Address of residency  
-ID-details: [...........]  (in case of address this is the full posting address)  
-[ ] I want to receive at most monthly notifications to this e-mail about `bob`, `project` or DONATEME.    
+E-mail: ..... 
+ID-document: [Passport Serial Number] / NIP (Poland) / Government ID  
+ID-details: [...........]  
+[x] I want to receive e-mail notifications  
+(*) I have NEVER before donated to `bob` either to general Bitcoin address nor Bank account
+( ) I have before donated to `bob`, not more then amount [     ] USD
+( ) I am not sure, maybe have donated before, you can contact me to discuss this later
 
 We store this data only for purpose of accounting donations.  
 We need to story copy of some of data for tax purposes sadly, but otherwise you can delete or modify the account.
 
 [ OK ]
 
+### Logged in as donor.
 
+Donate to `bob` (regarding `project1`).
 
-Logged in as donor.
+So far you donated to `bob` total of at most {......} USD
+(estimated by our accounting, looking at dates of arriving Bitcoin donations).
 
-Donate to `bobfoo` (regarding `project1`).
-
-So far you donated to `bobfoo` total of at most {......} USD (estimated by our accounting, looking
-at dates of arriving Bitcoin donations).
-
-If you donate up to 1000 USD then this is money is fully given to `bobfoo`. 
-If you donate up to 2500 USD then 12% is lost to taxation, rest is for `bobfoo`.  
-If you donate up to 5000 USD then 16% is lost to taxation, rest is for `bobfoo`.  
+If you donate up to ~1000 USD then this is money is fully given to `bobfoo`. 
+If you donate up to ~2500 USD then 12% is lost to taxation, rest is for `bobfoo`.  
+If you donate up to ~5000 USD then 16% is lost to taxation, rest is for `bobfoo`.  
 Anything above - 20% if lost to taxation.  
 
 If you're going to donate a lot, you can consider donating also to separate
@@ -115,30 +124,4 @@ You can also convince your friends to help this project as well, ew hope this pr
 
 
 ---
-
-
-
-
-W Polsce dana osoba prywatna może otrzymać datki i nie płaci od nich żadnego podatku ani ona, ani darczyńca (przynajmniej Polski darczyńca, a inni to zależnie od ew dodatkowych przepisów ich kraju), pod takimi warunkami:
-
-* otrzymane datki są do kwoty **4902 PLN na jednego darczyńcę**
-* * Limit ten zeruje się co 5 lat (TODO: jak liczone 5 lat?)
-* * w razie przekroczenia kwoty łącznej, opodatkowaniu podlego część przekraczająca limit, np dla jeden darowizny na 8000 podatek będzie więc od 8000-4902 złotych
-* osoba obdarowana
-* * może podać z jakiego powodu zbiera datki, chociaż NIE musi być to cel pożytku publicznego
-* * NIE musi się identyfikować danymi osobowymi, może podwać np. pseudonim twórczy
-* * jest rezydentem podatkowym Polski
-* darczyńca
-* * może być z dowolnego kraju i rezydentem dowolnego kraju
-* * nie musi się identyfikować
-* prawnie żadne ewidencjonowanie datków nie jest wymagane, jednakże warto to zbierać aby móc łatwiej wskazać źródło wzbogacenia się
-
-Zalecany sposób działania:
-
-* programista ma pseudonim np "Bob"
-* Bob tworzy program OpenSource
-* Bob podaje publicznie adres portfela Bitcoin, jako adres na datki: `Hi, I Bob am developer on ProjectFoobar, my Bitcoin donations address is: 3...... ; If you are donating to me second (or further) time per 5 years, then please use this form LINK to declare that.`
-
-
-
 
